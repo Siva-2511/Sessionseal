@@ -1,0 +1,9 @@
+{
+  "name": "com.sessionseal.helper",
+  "description": "SessionSeal Native Messaging Helper",
+  "path": "D:\\Download\\SessionSeal\\helper\\sessionseal-helper.bat",
+  "type": "stdio",
+  "allowed_extensions": [
+    "sessionseal@sessionseal.local"
+  ]
+}

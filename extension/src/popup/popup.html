@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SessionSeal</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand-group">
+        <span class="shield-icon" aria-hidden="true">🛡️</span>
+        <div>
+          <div class="brand">SessionSeal</div>
+          <div id="hw-status" class="hw-status">Checking key provider...</div>
+        </div>
+      </div>
+      <button id="lock-btn" class="pill-btn" type="button" title="Lock or unlock vault">Unlocked</button>
+    </header>
+
+    <section class="card site-card">
+      <div class="site-row">
+        <div id="site-origin" class="origin">Loading...</div>
+        <span id="status-badge" class="badge badge-off">OFF</span>
+      </div>
+      <div id="error-box" class="error-box hidden">
+        <strong id="error-code"></strong>
+        <span id="error-msg"></span>
+      </div>
+      <div class="card-actions">
+        <button id="toggle-btn" class="btn btn-primary" type="button">Protect this site</button>
+        <button id="wipe-btn" class="btn btn-danger hidden" type="button">Disable &amp; Wipe</button>
+      </div>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-box">
+        <div id="stat-sites" class="stat-val">0</div>
+        <div class="stat-label">Protected Sites</div>
+      </div>
+      <div class="stat-box">
+        <div id="stat-cookies" class="stat-val">0</div>
+        <div class="stat-label">Sealed Cookies</div>
+      </div>
+    </section>
+
+    <section class="card sites-list-card">
+      <div class="section-title">Protected Sites</div>
+      <ul id="sites-list" class="sites-list">
+        <li class="empty-msg">No sites protected yet.</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <button id="export-btn" class="btn btn-secondary" type="button">Export Diagnostics (No Secrets)</button>
+    </footer>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
